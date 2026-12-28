@@ -1,30 +1,30 @@
 class Cstm < Formula
   desc "Local direct messaging between agent sessions"
   homepage "https://github.com/the-fabri/consortium"
-  version "0.3.0"
+  version "0.4.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-aarch64-apple-darwin.tar.gz"
-      sha256 "d1679e6d4dd0db5b5dbf1d7ea62a37b7eab558b30681392b30b0ae7e0d41f03b"
+      sha256 "dab31f99604cc048dfbcfd1061af3c0c583903c6dfb8b1f4340a122a170c05d9"
     end
 
     on_intel do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-x86_64-apple-darwin.tar.gz"
-      sha256 "c62eb54c2acfab6a76cf391d61250682afc45f5a7c935e3bc60492fcc6a683fd"
+      sha256 "adf3916c685935b6fc22a4eec614b77a7160e4f710ce28d3f2763706eea0a1e8"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b70e5da51d531f4bdd709fabd67c6508a2a99ce6f1fce58526b776082eaaf695"
+      sha256 "cd9a2068139017f72411e8d7263dcea6e9245079a731564c6f6a199dd8f42277"
     end
 
     on_intel do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d19eddc8c03c58f24c580bd166473d9b88e687a23d42c443c00b667a8191a268"
+      sha256 "ce176526cc37224e6397b01bb795585e37c713b22b10197291ad782255beead8"
     end
   end
 
@@ -35,6 +35,9 @@ class Cstm < Formula
   def caveats
     <<~EOS
       Run cstm setup codex, cstm setup agy, or cstm setup claude for each client you use.
+      On Linux, use --service with setup to enable automatic worker updates.
+      If cstm doctor reports an older service, repeat your setup command with --service.
+      Restart manual workers yourself. Reopen client sessions to refresh MCP.
       Check your installation with cstm doctor.
       Run cstm uninstall before removing the formula.
     EOS
