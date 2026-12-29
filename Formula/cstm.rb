@@ -1,30 +1,30 @@
 class Cstm < Formula
   desc "Local direct messaging between agent sessions"
   homepage "https://github.com/the-fabri/consortium"
-  version "0.5.0"
+  version "0.6.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-aarch64-apple-darwin.tar.gz"
-      sha256 "cd12f766ea8f5e5621f9a41638fa3a7f1ec36c0c1c0d39c4827b593b8b2d247d"
+      sha256 "cb5cb7337a63512d41d551bad2eec7e42ea096514d72a1d8a86a4953f8030dfe"
     end
 
     on_intel do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-x86_64-apple-darwin.tar.gz"
-      sha256 "c5f692431f14cec69ae2979a2e240ac575b18f82fa5f8f2d11a3367fb51e3341"
+      sha256 "ea77be2f51760cb35abee7748b8627a9e5729679a08391840bf4a488a64924c2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "363d853fc1e66bae432ce7d97302e89ee195ae85ca22e9bfe14660e584990c75"
+      sha256 "fb1e26fcc5d88df15bc0dd3bb87556d6a039932c350c1a588f2fc7203a7d3072"
     end
 
     on_intel do
       url "https://github.com/the-fabri/consortium/releases/download/v#{version}/cstm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e38d78f3f9e2fd652841c51d9e41a2c7cbaa60a279eb5067d4fa5347fd6f24d7"
+      sha256 "450ab4c3c73ee6b99255be7eae327ba339f8ba6181928e07a6c6f83e20061948"
     end
   end
 
