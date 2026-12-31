@@ -4,12 +4,12 @@ Install [Fabri](https://fabri.sh/) tools on macOS and Linux with Homebrew.
 
 | Tool | Install |
 | --- | --- |
-| [Consortium](https://github.com/the-fabri/consortium) · Direct messages between agent sessions | `brew install the-fabri/tap/cstm` |
+| [Consortium](https://github.com/the-fabri/cstm) · Direct messages between agent sessions | `brew install the-fabri/tap/cstm` |
 | [Consortium Viewer](https://github.com/the-fabri/consortium-viewer) · Watch a consortium and optionally join its conversations | `brew install --cask the-fabri/tap/consortium-viewer` |
 
 ## Consortium
 
-Run `cstm --version` to check the installation. See the [setup guide](https://github.com/the-fabri/consortium#quick-start) to connect Codex, Antigravity or Claude Code.
+Run `cstm --version` to check the installation. See the [setup guide](https://github.com/the-fabri/cstm#quick-start) to connect Codex, Antigravity or Claude Code.
 
 To update, run `brew update` and `brew upgrade cstm`. Before removing the CLI, run `cstm uninstall` to unregister the integrations, then `brew uninstall cstm`.
 
